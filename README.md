@@ -1,5 +1,11 @@
 # Sundial
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-sundial — A calendar you schedule by drawing shadows." width="100%">
+</p>
+<!-- visual:end -->
+
 A calendar you schedule by drawing shadows. The day is an arc from sunrise to sunset; an event is a shadow
 on it. **Where the shadow falls is when it starts, and how long it is is how long it lasts.**
 
