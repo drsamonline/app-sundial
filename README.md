@@ -2,7 +2,7 @@
 
 <!-- visual:start -->
 <p align="center">
-  <img src="assets/readme/card.svg" alt="app-sundial — A calendar you schedule by drawing shadows." width="100%">
+  <img src="assets/readme/card.svg" alt="app-sundial: A calendar you schedule by drawing shadows." width="100%">
 </p>
 <!-- visual:end -->
 
